@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ansell-abraham.vercel.app/sitemap.xml
