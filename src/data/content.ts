@@ -41,7 +41,7 @@ export interface SkillGroup {
 }
 
 export const site = {
-  url: 'https://ansell-abraham.vercel.app', // TODO: replace with your real domain
+  url: 'https://ansell-portfolio.vercel.app',
   resume: '/Ansell_Abraham_Resume.pdf',
   formspreeId: import.meta.env.VITE_FORMSPREE_ID as string | undefined,
 };

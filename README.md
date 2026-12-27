@@ -106,7 +106,7 @@ Anything unfinished shows a visible yellow **TODO** badge on the page. Full list
 | Demo video slots | `content.ts` → `projects[n].video` |
 | Resume PDF | add `public/Ansell_Abraham_Resume.pdf` |
 | Gulf Indian School board and years (optional) | `content.ts` → `education.school.extra` |
-| Site URL `https://ansell-abraham.vercel.app` | `content.ts` → `site.url`, plus `index.html`, `public/robots.txt`, `public/sitemap.xml` (search for the URL) |
+| Site URL `https://ansell-portfolio.vercel.app` | `content.ts` → `site.url`, plus `index.html`, `public/robots.txt`, `public/sitemap.xml` (search for the URL) |
 | Formspree ID (optional) | `.env`, see below |
 
 ## Contact form (optional)

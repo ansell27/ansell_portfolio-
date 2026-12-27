@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ansell-abraham.vercel.app/sitemap.xml
+Sitemap: https://ansell-portfolio.vercel.app/sitemap.xml
