@@ -79,7 +79,7 @@ export const experience: Job[] = [
   {
     company: 'Singularity Games Pvt. Ltd. (BattleBucks)',
     year: '2026',
-    role: null, // TODO: add your role title, e.g. "QA / Automation Intern"
+    role: 'Quality Analyst',
     points: [
       'Root-cause debugging across builds, tracing issues through game states and functions and documenting findings for the dev team.',
       'Logged, tracked and reported issues in Jira in a structured QA workflow; automated parts of testing with OpenCode; collaborated cross-functionally via Slack.',
@@ -89,7 +89,7 @@ export const experience: Job[] = [
     company: 'Eqsoft Business Solutions Pvt. Ltd.',
     location: 'Thrissur',
     year: '2025',
-    role: null, // TODO: add your role title, e.g. "Software Development Intern"
+    role: 'Full Stack Development Intern',
     points: [
       'Built a production-ready mobile expense tracker (Money Tracker) with Flutter, .NET Core Web API and SQL Server, owning the full lifecycle from design to deployment.',
       'Integrated REST APIs end to end with JSON payloads for reliable client-backend data flow.',
